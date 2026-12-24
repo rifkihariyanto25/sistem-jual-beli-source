@@ -36,3 +36,7 @@ php artisan serve
 Set the database connection in `.env` before running the migrations.
 
 The admin panel is available at `http://localhost:8000/admin`. The initial account is created by `database/seeders/DatabaseSeeder.php` and should be changed before the application is published.
+
+## License
+
+[MIT License](LICENSE). Copyright (c) 2026 Rifki Aditya Hariyanto. Keep this copyright notice when you copy or reuse the code.
