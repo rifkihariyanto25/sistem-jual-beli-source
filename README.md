@@ -21,8 +21,8 @@ A web application for selling digital products, with an admin panel for managing
 Prerequisites: PHP 8.2 or later, Composer, and Node.js.
 
 ```bash
-git clone https://github.com/rifkihariyanto25/Digital-Product-Ecommerce.git
-cd Digital-Product-Ecommerce
+git clone https://github.com/rifkihariyanto25/digital-product-ecommerce.git
+cd digital-product-ecommerce
 composer install
 npm install
 cp .env.example .env
