@@ -1,24 +1,24 @@
-# E-commerce Produk Digital
+# Digital Product E-commerce
 
-Aplikasi web untuk menjual produk digital, dilengkapi panel admin untuk mengelola katalog dan isi halaman. Proyek ini dibangun dengan Laravel dan Filament.
+A web application for selling digital products, with an admin panel for managing the catalog and page content. It is built with Laravel and Filament.
 
-## Fitur
+## Features
 
-- Beranda dengan produk populer, produk terbaru, testimoni, dan tanya jawab
-- Halaman detail produk beserta voucher yang sedang berlaku
-- Halaman pembayaran
-- Panel admin untuk produk, kategori, pesanan, metode pembayaran, dan pengaturan situs
+- Home page with popular products, latest products, testimonials, and FAQs
+- Product detail page with currently valid vouchers
+- Checkout page
+- Admin panel for products, categories, orders, payment methods, and site settings
 
-## Teknologi
+## Tech Stack
 
 - Laravel 12
 - PHP 8.2
 - Filament 5
-- Tailwind CSS 4 dan Vite
+- Tailwind CSS 4 and Vite
 
-## Cara Menjalankan
+## Getting Started
 
-Prasyarat: PHP 8.2 atau lebih baru, Composer, dan Node.js.
+Prerequisites: PHP 8.2 or later, Composer, and Node.js.
 
 ```bash
 git clone https://github.com/rifkihariyanto25/Digital-Product-Ecommerce.git
@@ -33,6 +33,6 @@ npm run build
 php artisan serve
 ```
 
-Sesuaikan koneksi basis data pada berkas `.env` sebelum menjalankan migrasi.
+Set the database connection in `.env` before running the migrations.
 
-Panel admin tersedia di `http://localhost:8000/admin`. Akun awal dibuat oleh `database/seeders/DatabaseSeeder.php` dan sebaiknya diganti sebelum aplikasi dipublikasikan.
+The admin panel is available at `http://localhost:8000/admin`. The initial account is created by `database/seeders/DatabaseSeeder.php` and should be changed before the application is published.
